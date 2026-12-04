@@ -1,8 +1,8 @@
 class Sioyek < Formula
   desc "PDF viewer designed for reading research papers and technical books"
   homepage "https://sioyek.info"
-  url "https://github.com/ahrm/sioyek.git", revision: "4ed9455c8b97a315348c48429653d2b209356f7b", submodules: true
-  version "20261130-4ed9455"
+  url "https://github.com/ahrm/sioyek.git", revision: "80efed2c373d7428da7a39a3d2dd1c78ec6a50d8", submodules: true
+  version "20261203-80efed2"
   license "GPL-3.0-or-later"
   head "https://github.com/ahrm/sioyek.git", branch: "development", submodules: true
 
